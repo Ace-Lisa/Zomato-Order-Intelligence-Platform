@@ -1,0 +1,9 @@
+{
+  "chosen_model": "XGBoost weighted",
+  "threshold": 0.58,
+  "false_negative_cost_inr": 120,
+  "false_positive_cost_inr": 15,
+  "selection": "minimum out-of-fold training cost",
+  "cv_seed": 42,
+  "train_sha256": "6562cc15e32b27fb224cf0a0f5969257d14c6c5bbd044721afbdfeaa6167a411"
+}

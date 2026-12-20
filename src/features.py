@@ -34,5 +34,5 @@ def make_preprocessing(linear=True):
     return ColumnTransformer([('num',num,NUMERIC),('cat',cat,CATEGORICAL)],sparse_threshold=0)
 
 
-def pipeline(estimator,freq_counts,linear=True):
+def pipeline(estimator,freq_counts,linear=True,resampler=None):
     return Pipeline([('features',FunctionTransformer(build_features,kw_args={'freq_counts':freq_counts})),('preprocess',make_preprocessing(linear)),('model',estimator)])
