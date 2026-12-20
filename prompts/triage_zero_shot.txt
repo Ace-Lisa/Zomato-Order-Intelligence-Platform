@@ -1,0 +1,6 @@
+Role: You are a customer-support ticket triage analyst.
+Task: Classify the ticket into exactly one category.
+Allowed labels: delivery_delay, refund, wrong_item, payment_failure, food_quality, account.
+Constraints: Use only those labels. Return exactly one; no commentary or extra JSON keys.
+Required output format: {"category": "one_allowed_label"}
+Ticket: {ticket}

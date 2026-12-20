@@ -1,0 +1,6 @@
+{
+  "threshold": 0.25,
+  "selection": "highest combined correct-behavior rate over golden/OOS validation cases",
+  "vector_metric": "Chroma cosine similarity = 1 - distance",
+  "embedding_type": "TF-IDF 526-dimensional fallback"
+}

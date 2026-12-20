@@ -1,0 +1,4 @@
+segment,size,monthly_orders_mean,avg_order_value_inr_mean,promo_share_mean,late_night_share_mean,business_segment,recommended_action
+0,338,5.0759763313609465,647.2679289940828,0.1501183431952663,0.4015976331360947,Premium late-night buyers,Improve late-night rider capacity for high-value basket orders.
+1,842,3.063040380047506,280.61847980997624,0.10084323040380047,0.05445368171021378,Routine budget diners,Send a low-cost lunchtime reorder reminder after a completed delivery.
+2,620,9.007887096774194,421.3138064516129,0.45079032258064516,0.09741935483870967,Loyal deal seekers,"Offer a loyalty-points promotion tied to order frequency, not blanket discounts."

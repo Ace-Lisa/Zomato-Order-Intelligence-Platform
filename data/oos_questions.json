@@ -1,0 +1,34 @@
+[
+  {
+    "category": "near-domain",
+    "question": "Do you deliver to London?"
+  },
+  {
+    "category": "near-domain",
+    "question": "How many delivery agents work in Pune this evening?"
+  },
+  {
+    "category": "near-domain",
+    "question": "Can I order a gluten-free birthday cake from restaurant 9?"
+  },
+  {
+    "category": "near-domain",
+    "question": "What is your restaurant hygiene inspection score this week?"
+  },
+  {
+    "category": "far-domain",
+    "question": "What is the capital of France?"
+  },
+  {
+    "category": "far-domain",
+    "question": "How do stars form in galaxies?"
+  },
+  {
+    "category": "far-domain",
+    "question": "Who won the football world cup in 1998?"
+  },
+  {
+    "category": "far-domain",
+    "question": "What is the cube root of 512?"
+  }
+]
