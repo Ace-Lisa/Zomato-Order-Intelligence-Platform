@@ -77,6 +77,6 @@ def main():
       '- FastAPI lifespan and TestClient context: https://fastapi.tiangolo.com/advanced/testing-lifespan/',
       '- SciPy two-sample KS: https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ks_2samp.html',
     ]
-    (ROOT/'reports'/'partE_serving_and_responsible_ai.md').write_text('\n\n'.join(lines)+'\n')
+    (ROOT/'reports'/'partE_serving_and_responsible_ai.md').write_text('\n\n'.join(lines)+'\n',encoding='utf-8')
     print('Report tables written: unshifted & shifted PSI, city fairness, privacy inventory',len(privacy),'rows')
 if __name__=='__main__':main()

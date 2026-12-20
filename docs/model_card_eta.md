@@ -7,7 +7,7 @@ In-progress ETA refresh for Indian food-delivery operations only; not a guarante
 Deterministic synthetic Part A cleaned orders: 9,568 train and 2,392 held out. All transformations embedded in the model; raw input order timestamps transformed into cyclical time.
 
 ## Overall test metrics
-Baseline RMSE 14.749624 min, RMSE 4.912042 min, MAE 3.540573 min, RÂ² 0.889084.
+Baseline RMSE 14.749624 min, RMSE 4.912042 min, MAE 3.540573 min, R² 0.889084.
 
 ## City RMSE
 | city      |   RMSE_min |

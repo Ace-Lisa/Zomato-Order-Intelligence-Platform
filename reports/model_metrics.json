@@ -1,0 +1,10 @@
+{
+  "eta_baseline_rmse": 14.749624,
+  "eta_rmse": 4.912042,
+  "eta_mae": 3.540573,
+  "eta_r2": 0.889084,
+  "cancel_pr_auc": 0.329925,
+  "positive_rate": 0.065635,
+  "threshold": 0.58,
+  "train_sha256": "6562cc15e32b27fb224cf0a0f5969257d14c6c5bbd044721afbdfeaa6167a411"
+}
